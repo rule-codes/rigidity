@@ -1,0 +1,9 @@
+description: "Rigidity for Swift: flexural rigidity of a beam and of a plate, as kinds of quantity."
+topics:
+  - primitives
+  - quantity
+  - physics
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: atoms
