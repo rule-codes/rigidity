@@ -1,5 +1,4 @@
 extension Rigidity {
-    /// The flexural rigidity of a beam: Young's modulus times the second moment of area, stored in newton square metres.
     public enum Flexural {}
 }
 
@@ -8,6 +7,5 @@ extension Rigidity.Flexural: Quantity.Kind {
 }
 
 extension Rigidity.Flexural {
-    /// An amount of this kind, its scalar in newton square metres.
     public typealias Value<Scalar> = Tagged<Rigidity.Flexural, Scalar>
 }
