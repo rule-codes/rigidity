@@ -17,8 +17,8 @@ extension `Rigidity Tests` {
     }
 
     @Suite struct `A flexural rigidity is a modulus times a moment of area` {
-        @Test func `Its dimension balances`() {
-            #expect(Rigidity.Flexural.dimension == Modulus.Young.dimension * Moment.Area.dimension)
+        @Test func `Its dimension balances`() throws {
+            #expect(try Rigidity.Flexural.dimension == Modulus.Young.dimension * Moment.Area.dimension)
         }
 
         @Test func `E I, in both orders`() {
